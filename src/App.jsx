@@ -6,6 +6,7 @@ import Events from './components/Events'
 import ExploreEvents from './components/ExploreEvents'
 import Countdown from './components/Countdown'
 import Finale from './components/Finale'
+import Footer from './components/Footer'
 import EventPage from './components/EventPage'
 import { events } from './content'
 import { initSmoothScroll, scrollToTop, ScrollTrigger } from './utils/motion'
@@ -67,6 +68,7 @@ export default function App() {
           <Finale />
         </main>
       )}
+      {(selectedCategory || isExplorePage) && <div className="page-footer"><Footer /></div>}
     </>
   )
 }

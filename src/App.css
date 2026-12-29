@@ -295,6 +295,8 @@
 .finale__text { max-width: 35ch; margin: 1.5rem auto 2rem; font-size: 1.1rem; font-weight: 650; }
 .finale__inner > .btn { align-self: center; }
 .finale__burst { position: absolute; top: 10%; left: 13%; color: var(--yellow); font-size: clamp(6rem, 18vw, 15rem); line-height: 1; opacity: .35; -webkit-text-stroke: 3px #111; }
+.page-footer { padding: 1.5rem var(--gutter); background: #10151e radial-gradient(#fff3 1px, transparent 1px) 0 0 / 14px 14px; }
+.page-footer .footer { padding-top: 0; border-top: 0; }
 .footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-top: 1.3rem; border-top: 2px solid #ffffff66; color: #ddd; font-size: .88rem; }
 .footer__mark { display: inline-flex; align-items: center; color: white; }
 .footer__mark img { width: clamp(7rem, 10vw, 9rem); height: auto; }

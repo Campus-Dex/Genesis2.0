@@ -2,6 +2,7 @@ import { useRef } from 'react'
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import { fest } from '../content'
+import Footer from './Footer'
 
 export default function Finale() {
   const finaleRef = useRef(null)
@@ -42,13 +43,7 @@ export default function Finale() {
         <p className="finale__text">Two days. A campus full of possibilities. Come be part of the story.</p>
         <a className="btn btn--primary btn--large" href={fest.registerUrl} target="_blank" rel="noreferrer">Register now <span aria-hidden="true">↗</span></a>
       </div>
-      <footer className="footer">
-        <a className="footer__mark" href="#top" aria-label={`${fest.name} ${fest.year}`}>
-          <img src="/images/genesis-logo.webp" alt={`${fest.name} ${fest.year}`} />
-        </a>
-        <p>{fest.host} · {fest.venue}</p>
-        <a href="#top">Back to top ↑</a>
-      </footer>
+      <Footer />
     </section>
   )
 }
